@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neura</string>
+    <string name="tile_label">Neura Aura</string>
+    <string name="notif_channel_name">Ambient Aura</string>
+    <string name="notif_channel_desc">Silent status for daily screen-time edge aura.</string>
+</resources>

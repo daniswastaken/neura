@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+    <!-- Minimalist rounded halo with central neural spark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M7,3.5h10A3.5,3.5 0,0 1,20.5 7v10a3.5,3.5 0,0 1,-3.5 3.5H7A3.5,3.5 0,0 1,3.5 17V7A3.5,3.5 0,0 1,7 3.5z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,7.2C12.35,9.75 14.25,11.65 16.8,12C14.25,12.35 12.35,14.25 12,16.8C11.65,14.25 9.75,12.35 7.2,12C9.75,11.65 11.65,9.75 12,7.2z" />
+</vector>
